@@ -1,0 +1,16 @@
+[Unit]
+Description=Slack thread terminal
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=slacktty
+EnvironmentFile=/etc/slacktty.env
+ExecStart=/usr/local/bin/slacktty
+StateDirectory=slacktty
+StateDirectoryMode=0700
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

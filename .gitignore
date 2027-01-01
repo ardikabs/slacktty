@@ -1,0 +1,11 @@
+# Build & test artifacts
+bin/
+.coverage/
+slacktty
+
+# Local environment & session recordings
+.env
+*.cast
+
+# OS files
+.DS_Store
